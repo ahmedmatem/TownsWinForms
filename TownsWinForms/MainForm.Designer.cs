@@ -33,6 +33,9 @@
             idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             nameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             townBindingSource = new BindingSource(components);
+            buttonStartAddTown = new Button();
+            buttonStartEditTown = new Button();
+            buttonStartDeleteTown = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)townBindingSource).BeginInit();
             SuspendLayout();
@@ -68,11 +71,43 @@
             // 
             townBindingSource.DataSource = typeof(Data.Models.Town);
             // 
+            // buttonStartAddTown
+            // 
+            buttonStartAddTown.Location = new Point(350, 332);
+            buttonStartAddTown.Name = "buttonStartAddTown";
+            buttonStartAddTown.Size = new Size(212, 31);
+            buttonStartAddTown.TabIndex = 1;
+            buttonStartAddTown.Text = "Добавяне на град";
+            buttonStartAddTown.UseVisualStyleBackColor = true;
+            buttonStartAddTown.Click += buttonStartAddTown_Click;
+            // 
+            // buttonStartEditTown
+            // 
+            buttonStartEditTown.Location = new Point(350, 369);
+            buttonStartEditTown.Name = "buttonStartEditTown";
+            buttonStartEditTown.Size = new Size(212, 31);
+            buttonStartEditTown.TabIndex = 2;
+            buttonStartEditTown.Text = "Редактиране на град";
+            buttonStartEditTown.UseVisualStyleBackColor = true;
+            buttonStartEditTown.Click += buttonStartEditTown_Click;
+            // 
+            // buttonStartDeleteTown
+            // 
+            buttonStartDeleteTown.Location = new Point(350, 406);
+            buttonStartDeleteTown.Name = "buttonStartDeleteTown";
+            buttonStartDeleteTown.Size = new Size(212, 31);
+            buttonStartDeleteTown.TabIndex = 3;
+            buttonStartDeleteTown.Text = "Изтриване на град";
+            buttonStartDeleteTown.UseVisualStyleBackColor = true;
+            // 
             // MainForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(568, 450);
+            Controls.Add(buttonStartDeleteTown);
+            Controls.Add(buttonStartEditTown);
+            Controls.Add(buttonStartAddTown);
             Controls.Add(dataGridView1);
             Name = "MainForm";
             Text = "Градове";
@@ -88,5 +123,8 @@
         private BindingSource townBindingSource;
         private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn nameDataGridViewTextBoxColumn;
+        private Button buttonStartAddTown;
+        private Button buttonStartEditTown;
+        private Button buttonStartDeleteTown;
     }
 }
